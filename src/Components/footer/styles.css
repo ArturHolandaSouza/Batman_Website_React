@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Kdam+Thmor+Pro&display=swap');
+
+footer {
+    height: 300px;
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+span {
+    color: #fff;
+    font-family: 'Kdam Thmor Pro', sans-serif;
+}
+
+.footer-navigation {
+    display: flex;
+    margin-right: 40px;
+}
+
+.footer-list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#logo {
+    width: 150px;
+    height: 90px;
+}
+
+@media(max-width: 768px) {
+    
+    .footer-navigation {
+        display: block;
+        margin-right: 80px;
+    }
+
+    nav {
+        display: none;
+    }
+}
