@@ -1,4 +1,3 @@
-import React from "react";
 import Header from "../../Components/header/header";
 import './styles.css';
 import Video from '../../assets/Batman_Trailer.mp4';
